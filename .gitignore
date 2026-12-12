@@ -1,0 +1,31 @@
+target/
+data/
+.env
+.idea/
+.vscode/
+*.log
+# Maven build files
+target/
+*.class
+
+# Local database
+data/
+*.mv.db
+*.trace.db
+
+# IDE configuration
+.vscode/
+.idea/
+*.iml
+
+# Environment variables and secrets
+.env
+.env.*
+application-local.properties
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
