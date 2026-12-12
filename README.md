@@ -9,7 +9,7 @@ java -version
 mvn -version
 mvn spring-boot:run
 ```
-Open http://localhost:8080. Default H2 database persists in `data/`; no database installation needed. Internet is required for the first API fetch. Optionally set `$env:CHESS_USER_AGENT = 'ChessRank/1.0 (contact: sayanlive11@gmail.com)'`
+Open http://localhost:8080. Default H2 database persists in `data/`; no database installation needed. Internet is required for the first API fetch. Optionally set `$env:CHESS_USER_AGENT = 'ChessRank/1.0 (contact: your-email@example.com)'` before starting, replacing the address with your own.
 
 ## MySQL mode
 Create the database in MySQL: `CREATE DATABASE chessrank CHARACTER SET utf8mb4;` then run:
